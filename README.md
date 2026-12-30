@@ -44,12 +44,10 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="assets/kyochon-store.gif" width="240" alt="픽업 · 배달 선택 → 지도에서 매장 선택" /></td>
-    <td align="center" width="33%"><img src="assets/kyochon-menu.gif" width="240" alt="메뉴 탐색 → 장바구니 담기" /></td>
-    <td align="center" width="33%"><img src="assets/kyochon-checkout.gif" width="240" alt="쿠폰 적용 → 간편결제 수단 선택" /></td>
+    <td align="center" width="50%"><img src="assets/kyochon-menu.gif" width="240" alt="메뉴 탐색 → 장바구니 담기" /></td>
+    <td align="center" width="50%"><img src="assets/kyochon-checkout.gif" width="240" alt="쿠폰 적용 → 간편결제 수단 선택" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>픽업 · 배달 선택 → 지도에서 매장 선택</sub></td>
     <td align="center"><sub>메뉴 탐색 → 장바구니 담기</sub></td>
     <td align="center"><sub>쿠폰 적용 → 간편결제 수단 선택</sub></td>
   </tr>
