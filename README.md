@@ -8,7 +8,7 @@
 
 *Flutter developer with 6 years of shipping production apps (edu · commerce · healthcare). Comfortable communicating in written English — technical docs, papers, and App Store reviewer correspondence.*
 
-- 누적 가입자 200만 「교촌치킨」 등 멀티 브랜드 주문앱 — **Crash-free 사용자 88% → 98%** · 순환 이벤트 구조 개선 · DI 도입
+- 누적 회원 733만 「교촌치킨」(2025년 말) 등 멀티 브랜드 주문앱 — **Crash-free 사용자 88% → 98%** · 순환 이벤트 구조 개선 · DI 도입
 - 누적 가입자 150만 「오늘학교」 모바일팀(4명) 리드 — 아키텍처 전환, GitHub Actions + Fastlane CI/CD · 점진적 배포 구축
 - 의료기기 소프트웨어(SaMD) 근골격계 측정 시술자 앱(Galaxy Tab) — 영어(미국) · 프랑스어 현지화, 시연 · 병원 납품 기능 / 허리보호대 제작용 시제품 풀스택(앱 + 어드민 웹)
 - 국가슈퍼컴퓨팅경진대회 3회 수상 (최우수상 2회)
@@ -34,7 +34,7 @@
 - 허리보호대 제작용 시제품 풀스택 개발: Flutter 앱 + 어드민 웹(Next.js · Prisma · PostgreSQL)
 
 **푸드대시** — 프랜차이즈 자사 배달 주문 앱 · 모바일 엔지니어 (2023.11 ~ 2025.12 · App 2 · BE 4 · FE 2)
-- 교촌치킨(누적 가입자 200만) · 읍천리382 · 자담치킨 등 멀티 브랜드 앱 신규 기능 개발과 운영
+- 교촌치킨(누적 회원 733만, 2025년 말) · 읍천리382 · 자담치킨 등 멀티 브랜드 앱 신규 기능 개발과 운영
 - 스탬프 프로모션, 상품권 · 쿠폰, 메뉴 시스템, 회원 관리, 주문 상태 알림 화면 개발, App Store · Play Store 관리
 - 외부 플랫폼 상품권 등록 · 사용, 사일런트 푸시로 주문 접수 → 조리 → 배달 상태 실시간 반영, 회원가입 개편(KCB 본인인증)
 - **Crash-free 사용자 비율 88% → 98%** (Firebase Crashlytics)

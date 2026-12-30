@@ -8,7 +8,7 @@ Flutter developer with 6 years of shipping production apps (edu · commerce · h
 
 *Comfortable communicating in written English — technical docs, papers, and App Store reviewer correspondence.*
 
-- Multi-brand ordering apps including *Kyochon Chicken* (2M sign-ups) — **crash-free users 88% → 98%** · fixed circular event flows · introduced DI
+- Multi-brand ordering apps including *Kyochon Chicken* (7.33M members as of end-2025) — **crash-free users 88% → 98%** · fixed circular event flows · introduced DI
 - Led the 4-person mobile team for *Today School* (1.5M sign-ups) — architecture migration, CI/CD with GitHub Actions + Fastlane, staged rollouts
 - Software as a Medical Device (SaMD): musculoskeletal measurement app for clinicians (Galaxy Tab) — English (US) and French localization, demo and hospital delivery features / full-stack prototype for back brace manufacturing (app + admin web)
 - National Supercomputing Competition, awarded 3 times (Top Excellence Award twice)
@@ -34,7 +34,7 @@ Flutter developer with 6 years of shipping production apps (edu · commerce · h
 - Full-stack prototype for back brace manufacturing: Flutter app + admin web (Next.js · Prisma · PostgreSQL)
 
 **FoodDash** — White-label delivery ordering apps for franchises · Mobile Engineer (2023.11 – 2025.12 · App 2 · BE 4 · FE 2)
-- Built and maintained features for multi-brand apps: *Kyochon Chicken* (2M sign-ups), *Eupcheonri 382*, *Jadam Chicken*, and more
+- Built and maintained features for multi-brand apps: *Kyochon Chicken* (7.33M members as of end-2025), *Eupcheonri 382*, *Jadam Chicken*, and more
 - Stamp promotions, gift cards and coupons, menu system, member management, order status screens; managed App Store and Play Store releases
 - Third-party gift card registration and redemption; real-time order status (received → cooking → delivering) via silent push; sign-up revamp with KCB identity verification
 - **Crash-free users 88% → 98%** (Firebase Crashlytics)
