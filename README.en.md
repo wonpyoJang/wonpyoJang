@@ -44,12 +44,10 @@ Flutter developer with 6 years of shipping production apps (edu · commerce · h
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="assets/kyochon-store.gif" width="240" alt="Pickup or delivery → choose a store on the map" /></td>
-    <td align="center" width="33%"><img src="assets/kyochon-menu.gif" width="240" alt="Browse menu → add to cart" /></td>
-    <td align="center" width="33%"><img src="assets/kyochon-checkout.gif" width="240" alt="Apply coupon → choose a payment method" /></td>
+    <td align="center" width="50%"><img src="assets/kyochon-menu.gif" width="240" alt="Browse menu → add to cart" /></td>
+    <td align="center" width="50%"><img src="assets/kyochon-checkout.gif" width="240" alt="Apply coupon → choose a payment method" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Pickup or delivery → choose a store on the map</sub></td>
     <td align="center"><sub>Browse menu → add to cart</sub></td>
     <td align="center"><sub>Apply coupon → choose a payment method</sub></td>
   </tr>
